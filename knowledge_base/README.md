@@ -1,0 +1,1 @@
+SmartShop fictional policies are seeded in core.py and editable in the Build dashboard. They are not official Olist policies. Historical orders cannot establish current refund rights, inventory, or shipment location. Semantic retrieval ranks approved policy texts with Ollama embeddings; no vector database or PDF ingestion is required in this version.

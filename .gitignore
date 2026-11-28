@@ -1,0 +1,35 @@
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Business data, conversations, tickets and SQLite sidecar files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.building
+/data/*
+!/data/README.md
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+.vscode/
+
+# Local backups and generated diagnostic conversations
+restore_backups/
+local_evaluation.json
+local_verification.json
+smartshop-events*.json
+*.log

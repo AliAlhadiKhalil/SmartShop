@@ -1,0 +1,4 @@
+# Local dashboard, retrieval and tests. Optional channel packages are not needed.
+requests>=2.31,<3
+streamlit>=1.36,<2
+pytest>=8,<10
